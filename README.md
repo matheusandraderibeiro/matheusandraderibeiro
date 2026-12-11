@@ -5,7 +5,7 @@
 ---
 ### **`Técnico em Desenvolvimento de Sistemas`**
 ---
-<h3><p font-size="40"><b>🧠 Programming Language</b></p><a href="#"><img src="https://skill-icons-fast.vercel.app/api/icons?i=html,css,js,java&titles=true"/></a></h3>
+<h3><p font-size="40"><b>🧠 Programming Language</b></p><a href="#"><img src="https://skill-icons-fast.vercel.app/api/icons?i=html,css,javascript,java,vscode,git,github&titles=true"/></a></h3>
 
 ---
 
