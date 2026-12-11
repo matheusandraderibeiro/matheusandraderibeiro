@@ -3,30 +3,30 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00FFB6&size=35&center=true&vCenter=true&width=1000&lines=Prazer,+meu+none+é+Matheus+de+Andrade+Ribeiro+:%29)](https://git.io/typing-svg)
 
 ---
+### **`Técnico em Desenvolvimento de Sistemas`**
+---
+<h3><p font-size="40"><b>🧠 Programming Language</b></p><a href="#"><img src="https://skill-icons-fast.vercel.app/api/icons?i=html,css,js,java&titles=true"/></a></h3>
 
-<div>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img align="center" height="160em" src="https://github-readme-stats.vercel.app/api?username=matheusandraderibeiro&show_icons=true&theme=radical" />
-    <img align="center" height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheusandraderibeiro&theme=dracula&hide_border=false&&layout=compact"/>
-  </a>
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  
+[![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs?username=matheusandraderibeiro&layout=donut&theme=radical)](https://github.com/matheusandraderibeiro/github-readme-stats)
+
+![Pranesh's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=matheusandraderibeiro&show_icons=true&theme=radical) 
+
+[![GitHub Streak](https://github-readme-stats-fast.vercel.app/api/streak?username=matheusandraderibeiro&theme=radical)](https://github.com/matheusandraderibeiro/github-readme-stats-fast)
 </div>
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Matheus-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Matheus-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Matheus-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Matheus-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-</div>
-
-##
-
-## Formas de contato.
-
-<div>
-  <a href="https://www.instagram.com/linckfall/?next=%2F" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://discord.com/channels/@me" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>
-  <a href = "mailto:contatomatheus.a.r.01020@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/feed/?trk=nav_logo" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+---
+### 🔗 Connect with Me
+<p align="center">
+  <a href="https://github.com/matheusandraderibeiro" target="_blank"><img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/matheus-de-andrade-ribeiro/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href = "mailto:contatomatheusdeandraderibeiro@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+   <a href="https://www.instagram.com/mat43_us/?next=%2F" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+</p>
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00FFB6&height=120&section=footer"/>
