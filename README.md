@@ -16,7 +16,6 @@
 [![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs?username=matheusandraderibeiro&layout=donut&theme=radical)](https://github.com/matheusandraderibeiro/github-readme-stats)
 
 ![Pranesh's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=matheusandraderibeiro&show_icons=true&theme=radical) 
-
 [![GitHub Streak](https://github-readme-stats-fast.vercel.app/api/streak?username=matheusandraderibeiro&theme=radical)](https://github.com/matheusandraderibeiro/github-readme-stats-fast)
 </div>
 
