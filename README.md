@@ -4,11 +4,11 @@
 
 ---
 ### **`Técnico em Desenvolvimento de Sistemas`**
-<p>Sou Técnico em Desenvolvimento de Sistemas, com foco na área de Tecnologia da Informação e interesse especial pelo desenvolvimento de software. Tenho o Java como principal linguagem e também conhecimentos em HTML, CSS e JavaScript, que utilizo para ampliar minha compreensão sobre o desenvolvimento de aplicações.</p>
+Sou Técnico em Desenvolvimento de Sistemas, com foco na área de Tecnologia da Informação e interesse especial pelo desenvolvimento de software. Tenho o Java como principal linguagem e também conhecimentos em `HTML`, `CSS` e `JavaScript`, que utilizo para ampliar minha compreensão sobre o desenvolvimento de aplicações.
 
-<p>Antes de direcionar minha carreira para a tecnologia, trabalhei em áreas que exigiam organização, responsabilidade, atenção e disciplina. Essas experiências influenciaram a forma como encaro o desenvolvimento: com foco, disposição para aprender e preocupação em entregar um trabalho bem feito.</p>
+Antes de direcionar minha carreira para a tecnologia, trabalhei em áreas que exigiam organização, responsabilidade, atenção e disciplina. Essas experiências influenciaram a forma como encaro o desenvolvimento: com foco, disposição para aprender e preocupação em entregar um trabalho bem feito.
 
-<p>Atualmente, busco aplicar minha formação e meus conhecimentos técnicos em projetos e oportunidades na área de tecnologia. Tenho interesse em continuar evoluindo como desenvolvedor, aprender com profissionais mais experientes e contribuir para a criação de soluções úteis, bem estruturadas e alinhadas às necessidades do negócio.</p>
+Atualmente, busco aplicar minha formação e meus conhecimentos técnicos em projetos e oportunidades na área de tecnologia. Tenho interesse em continuar evoluindo como desenvolvedor, aprender com profissionais mais experientes e contribuir para a criação de soluções úteis, bem estruturadas e alinhadas às necessidades do negócio.
 
 ---
 <h3><p font-size="40"><b>🧠 Programming Language</b></p><a href="#"><img src="https://skill-icons-fast.vercel.app/api/icons?i=html,css,javascript,java,vscode,git,github&titles=true"/></a></h3>
